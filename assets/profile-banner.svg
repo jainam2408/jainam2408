@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d1c"/><stop offset=".55" stop-color="#111735"/><stop offset="1" stop-color="#21104a"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#35c9ff"/><stop offset="1" stop-color="#a879ff"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#397dff" stop-opacity=".32"/><stop offset="1" stop-color="#397dff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".58" stop-color="#101114"/><stop offset="1" stop-color="#211a0b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b0"/><stop offset=".45" stop-color="#d6a83d"/><stop offset="1" stop-color="#8f681d"/></linearGradient>
+ <radialGradient id="planet"><stop stop-color="#6e5522"/><stop offset=".72" stop-color="#211b10"/><stop offset="1" stop-color="#090a0c"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-<circle cx="1030" cy="80" r="250" fill="url(#glow)"/>
-<circle cx="1110" cy="260" r="190" fill="url(#glow)"/>
-<g fill="none" stroke="#6e83c8" stroke-opacity=".24">
- <path d="M720 0V320M820 0V320M920 0V320M1020 0V320M1120 0V320"/>
- <path d="M650 60H1200M650 120H1200M650 180H1200M650 240H1200"/>
- <path d="M690 300L1190 10M820 320L1200 100M650 210L1050 0"/>
+<rect width="1200" height="340" rx="22" fill="url(#space)"/>
+<g fill="#f4d98b">
+ <circle cx="650" cy="54" r="1.7"/><circle cx="720" cy="118" r="1.2"/><circle cx="800" cy="38" r="1.4"/><circle cx="905" cy="80" r="1.5"/><circle cx="1040" cy="42" r="1.8"/><circle cx="1140" cy="105" r="1.2"/><circle cx="690" cy="258" r="1.1"/><circle cx="840" cy="290" r="1.7"/><circle cx="1000" cy="230" r="1.2"/><circle cx="1160" cy="275" r="1.5"/><circle cx="560" cy="200" r="1.1"/><circle cx="470" cy="50" r="1.2"/>
 </g>
-<g fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
- <path d="M910 102l-38 35 38 35M990 102l38 35-38 35M970 88l-40 98"/>
- <path d="M1080 75h54v54h-54z" opacity=".55"/>
- <path d="M1093 102h28M1107 88v28" opacity=".8"/>
+<g fill="none" stroke="#b58b35" stroke-opacity=".2"><path d="M600 0L920 340M740 0L1060 340M880 0L1200 320M600 260L1120 0"/></g>
+<circle cx="1000" cy="190" r="150" fill="url(#planet)"/>
+<ellipse cx="1000" cy="190" rx="220" ry="54" transform="rotate(-18 1000 190)" fill="none" stroke="#d6a83d" stroke-width="2" opacity=".8"/>
+<ellipse cx="1000" cy="190" rx="235" ry="62" transform="rotate(-18 1000 190)" fill="none" stroke="#d6a83d" stroke-width="9" opacity=".12" filter="url(#glow)"/>
+<path d="M865 118c65 28 154 30 267 0M870 250c70-25 150-26 260 0" fill="none" stroke="#b58b35" opacity=".22"/>
+<g transform="translate(740 105)" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M0 22l-25 22 25 22M82 22l25 22-25 22M69 10L13 78"/>
 </g>
-<text x="76" y="92" fill="#9bb2e9" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="5">INFORMATION TECHNOLOGY • AI / ML</text>
-<text x="72" y="166" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">Jainam Bam</text>
-<rect x="76" y="194" width="88" height="5" rx="2.5" fill="url(#accent)"/>
-<text x="76" y="238" fill="#d6def7" font-family="Arial,Helvetica,sans-serif" font-size="24">Code with purpose. Build what matters.</text>
-<text x="76" y="278" fill="#91a1cc" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="2">PYTHON  /  JAVA  /  C++  /  MACHINE LEARNING  /  RAG</text>
-<circle cx="1120" cy="54" r="3" fill="#a879ff"/><circle cx="1060" cy="210" r="4" fill="#35c9ff"/><circle cx="780" cy="270" r="3" fill="#a879ff"/>
+<text x="74" y="78" fill="#c5a65c" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="5">INFORMATION TECHNOLOGY  /  AI &amp; ENGINEERING</text>
+<text x="70" y="160" fill="#f7f2e6" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700">Jainam Bam</text>
+<rect x="76" y="187" width="112" height="4" rx="2" fill="url(#gold)"/>
+<text x="74" y="235" fill="#e4d7b5" font-family="Arial,Helvetica,sans-serif" font-size="25">Exploring ideas beyond the horizon.</text>
+<text x="76" y="282" fill="#a99a78" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2.5">PYTHON  •  JAVA  •  C++  •  MACHINE LEARNING  •  RAG</text>
+<text x="1090" y="316" fill="#9c7b36" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="3">COSMIC / BUILD</text>
 </svg>
