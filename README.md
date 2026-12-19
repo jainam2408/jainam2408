@@ -50,6 +50,14 @@ A project focused on making DNS activity easier to monitor and manage through a 
 - **Focus:** DNS · Networking · Monitoring · Security
 - **Repository:** [Explore the source code →](https://github.com/jainam2408/DNS-Sentinel)
 
+### ◈ [Scrollora](https://github.com/jainam2408/Scrollora)
+**Cinematic scroll-driven web experience**
+
+A lightweight visual website where scrolling drives a sequence of animation frames, creating an interactive product-story experience.
+
+- **Focus:** JavaScript · Vite · Scroll Animation · Interactive Web Design
+- **Repository:** [Explore Scrollora →](https://github.com/jainam2408/Scrollora)
+
 ### ◈ LOOPGUARD AI — *In Development*
 **ML-powered code risk detection and RAG-based debugging assistant**
 
