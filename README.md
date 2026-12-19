@@ -58,25 +58,9 @@ An individual research-oriented project aiming to analyse source code in **Pytho
 - **Planned modules:** Code feature extraction · ML-based risk classification · RAG retrieval · Explainable debugging suggestions
 - **Current stage:** Architecture and implementation planning
 
-### ◈ P2P Microgrid Energy Trading — *Research / Simulation*
-**ML-driven dynamic pricing for peer-to-peer energy trading**
-
-A simulation-based research project exploring how prosumers and consumers can trade energy using dynamic pricing, renewable generation, and demand information.
-
-- **Planned modules:** Prosumers and consumers · PV/load simulation · Pricing strategies · Baseline comparison
-- **Current stage:** Research and simulation design
 
 ---
 
-## ✦ GitHub Telemetry
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jainam2408&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C9A227&text_color=E8E1D0&icon_color=D6A83D&ring_color=C9A227" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainam2408&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C9A227&text_color=E8E1D0&icon_color=D6A83D" alt="Most used languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jainam2408&hide_border=true&background=0D0D0D&ring=C9A227&fire=E0B84F&currStreakLabel=C9A227&sideLabels=C9A227&dates=9A927E&currStreakNum=F5EBD2&sideNums=F5EBD2" alt="GitHub contribution streak"/>
-</p>
 
 ---
 
