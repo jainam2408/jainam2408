@@ -34,7 +34,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Machine%20Learning-111111?style=flat-square&logo=scikitlearn&logoColor=C9A227"/>
   <img src="https://img.shields.io/badge/Deep%20Learning-111111?style=flat-square&logo=pytorch&logoColor=C9A227"/>
-  <img src="https://img.shields.io/badge/RAG%20Systems-111111?style=flat-square&logo= bookstack&logoColor=C9A227"/>
+  <img src="https://img.shields.io/badge/RAG%20Systems-111111?style=flat-square&logo=bookstack&logoColor=C9A227"/>
   <img src="https://img.shields.io/badge/Cybersecurity-111111?style=flat-square&logo=datadog&logoColor=C9A227"/>
 </p>
 
@@ -58,17 +58,15 @@ A lightweight visual website where scrolling drives a sequence of animation fram
 - **Focus:** JavaScript · Vite · Scroll Animation · Interactive Web Design
 - **Repository:** [Explore Scrollora →](https://github.com/jainam2408/Scrollora)
 
-### ◈ LOOPGUARD AI — *In Development*
-**ML-powered code risk detection and RAG-based debugging assistant**
+### ◈ [LOOPGUARD AI](https://github.com/jainam2408/LOOPGUARD-AI) — *Functional Prototype · Refinement in Progress*
+**ML-powered, multi-language code risk detection and RAG-assisted debugging platform**
 
-An individual research-oriented project aiming to analyse source code in **Python, Java, and C++**, identify potential code risks, and provide context-aware debugging guidance using retrieval-augmented generation.
+An individual project that analyzes **Python, Java, and C++** source code to identify potentially risky patterns, estimate code risk, and provide context-aware debugging guidance.
 
-- **Planned modules:** Code feature extraction · ML-based risk classification · RAG retrieval · Explainable debugging suggestions
-- **Current stage:** Architecture and implementation planning
-
-
----
-
+- **Built with:** Tree-sitter · Static Analysis · Machine Learning · ChromaDB · BM25 · RAG · FastAPI · React
+- **Current stage:** Core implementation is in place; bug fixing, false-positive reduction, regression testing, and model refinement are ongoing.
+- **Next focus:** Improve analysis accuracy, generate source-aware fixes, and strengthen language-specific explanations.
+- **Repository:** [Explore LOOPGUARD AI →](https://github.com/jainam2408/LOOPGUARD-AI)
 
 ---
 
