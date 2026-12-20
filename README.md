@@ -71,6 +71,20 @@ An individual project that analyzes **Python, Java, and C++** source code to ide
 
 ---
 
+### ◈ [Disaster Evacuation Simulator](https://github.com/jainam2408/Disaster-Evacuation-System) — *Implemented Academic Prototype*
+**Mathematics-driven emergency crowd evacuation simulation and exit-allocation optimization**
+
+An interactive Python application that models evacuation from a predefined building layout and compares probabilistic, queue-based evacuation with a min-max linear-programming strategy. It combines mathematical modelling, simulation, optimization, and interactive visual analytics.
+
+- **Core methods:** Softmax exit-choice modelling · FCFS queueing · NetworkX shortest paths · SciPy HiGHS linear programming · Monte Carlo analysis
+- **Features:** Configurable population and mobility, fire/flood/blocked-exit scenarios, animated Plotly floor plan, evacuation KPI comparisons, and 95% confidence intervals.
+- **Stack:** Python · Streamlit · NumPy · Pandas · SciPy · NetworkX · Plotly · pytest
+- **Testing:** Includes 12 unit tests covering simulation mechanics, statistics, and optimization.
+- **Scope:** Uses a predefined building and simulated hazards; it is an academic prototype, not a live sensor/CCTV system or certified life-safety product.
+- **Repository:** [Explore the simulator →](https://github.com/jainam2408/Disaster-Evacuation-System)
+
+---
+
 ## ✦ Find Me
 
 <p align="center">
