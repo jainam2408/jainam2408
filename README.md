@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20MACHINE%20LEARNING-C9A227?style=flat-square&labelColor=111111" alt="Focus"/>
   <img src="https://img.shields.io/badge/LANGUAGES-PYTHON%20%7C%20JAVA%20%7C%20C++-C9A227?style=flat-square&labelColor=111111" alt="Languages"/>
   <a href="https://github.com/jainam2408"><img src="https://img.shields.io/badge/GITHUB-jainam2408-C9A227?style=flat-square&logo=github&logoColor=C9A227&labelColor=111111" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/jainam-bam-472baa431"><img src="https://img.shields.io/badge/LINKEDIN-Connect%20with%20me-C9A227?style=flat-square&logo=linkedin&logoColor=C9A227&labelColor=111111" alt="LinkedIn"/></a>
 </p>
 
 ---
@@ -74,6 +75,7 @@ An individual project that analyzes **Python, Java, and C++** source code to ide
 
 <p align="center">
   <a href="https://github.com/jainam2408"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-C9A227?style=for-the-badge&logo=github&logoColor=C9A227&labelColor=111111" alt="GitHub profile"/></a>
+  <a href="https://www.linkedin.com/in/jainam-bam-472baa431"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-C9A227?style=for-the-badge&logo=linkedin&logoColor=C9A227&labelColor=111111" alt="LinkedIn profile"/></a>
 </p>
 
 <p align="center"><em>“The universe is vast. So are the possibilities.”</em> ✦</p>
